@@ -129,7 +129,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-l
 .gift{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .gift > div{border-radius:18px;padding:14px;min-height:96px;display:flex;flex-direction:column;justify-content:space-between}
 .gift__w{background:linear-gradient(135deg,#4F7FE0,#8A5BE8);color:#fff}
-.gift__w img{height:22px;width:auto;filter:brightness(0) invert(1)}
+.gift__w img{align-self:flex-start;flex:none;height:22px;width:auto;max-width:100%;object-fit:contain;filter:brightness(0) invert(1)}
 .gift__w b,.gift__f b{font:600 14px/1.25 'Ploni',system-ui,sans-serif}
 .gift__f{background:var(--lav)}
 .gift__f strong{font:700 30px/1 'Ploni',system-ui,sans-serif;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;align-self:flex-start}
@@ -597,7 +597,7 @@ body:not([data-user="member"]) [data-only="member"],body[data-user="member"] [da
   const show = i => {
     cur = i; const c = C[i];
     tabsEl.querySelectorAll('.st__tab').forEach((b, k) => b.setAttribute('aria-selected', k === i));
-    info.innerHTML = `<span class="info__n">קונספט ${i + 1} מתוך ${C.length}</span><h2>${c.name}</h2><p class="info__story">${c.story}</p>${c.extra || ''}<details class="info__more" ${matchMedia('(min-width:900px)').matches ? 'open' : ''}><summary>מה משתנה, ועל מה זה נשען</summary><h3>מה משתנה</h3><ul>${c.change.map(x => `<li>${x}</li>`).join('')}</ul>${c.bare ? '' : `<h3>מה נשאר</h3><ul><li>הסדר: הירו, הכרטיס (או "נמשיך מאיפה שעצרת"), מבצעים, Allstars, סול, תוספות</li><li>הפונט, הגרדיאנט, כפתורי 48, כרטיסים של 240×320 בכל קרוסלה</li></ul>`}<h3>על מה זה נשען</h3><div class="info__refs">${c.refs.map(r => `<a href="${r[1]}" target="_blank" rel="noopener">${r[0]}</a>`).join('')}</div></details>`;
+    info.innerHTML = `<span class="info__n">קונספט ${i + 1} מתוך ${C.length}</span><h2>${c.name}</h2><p class="info__story">${c.story}</p>${c.extra || ''}<details class="info__more" ${matchMedia('(min-width:900px)').matches ? 'open' : ''}><summary>מה משתנה</summary><h3>מה משתנה</h3><ul>${c.change.map(x => `<li>${x}</li>`).join('')}</ul></details>`;
     screen.onscroll = null; screen.onwheel = null; screen.classList.toggle('snap', !!c.snap); screen.classList.toggle('bare', !!c.bare);
     v33 = null; v33want = c.bare ? document.body.dataset.user : null;
     screen.innerHTML = (c.snap || c.bare ? '' : hdr()) + c.render(); screen.scrollTop = 0;
