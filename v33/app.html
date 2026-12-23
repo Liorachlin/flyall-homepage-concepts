@@ -5745,5 +5745,46 @@ void main(){
 })();
 
 </script>
+<!-- concepts file only (designer, 2026-12-23): concept 6's search matches the other concepts, four product tabs over one field.
+     This changes only the copy inside the concepts link; v3.3 itself (its own links and repo) is untouched -->
+<style>
+body .sbox{display:none!important}
+/* (designer, 2026-12-23) the opening carousel at half height, fading out at the bottom, with the tabs and the field over the fade; the three tiles are gone */
+body #hero{height:422px!important;min-height:0!important}
+body #hero::after{content:"";position:absolute;inset:auto 0 0;z-index:2;height:190px;pointer-events:none;background:linear-gradient(to bottom,rgba(245,247,250,0),rgba(245,247,250,.8) 55%,#F5F7FA)}
+body .cs6{margin-top:-132px}
+body #hero .hero__tx{top:58px!important;bottom:auto!important}
+body #hero .hero__dots{display:none!important}
+body .qtiles{display:none!important}
+.cs6{position:relative;z-index:3}
+.cs6__tabs{display:flex;gap:6px;margin-bottom:10px}
+.cs6__tab{flex:1 1 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:60px;padding:0;border:1px solid rgba(14,22,38,.08);border-radius:14px;background:#fff;cursor:pointer;font:400 13px/1 'Ploni',var(--ds-font,system-ui),sans-serif;color:#5B6476}
+.cs6__tab svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cs6__tab[aria-selected="true"]{border-color:rgba(107,63,217,.35);color:#0E1626;font-weight:600;box-shadow:0 4px 12px rgba(130,74,234,.12)}
+.cs6__tab[aria-selected="true"] svg{color:#6B3FD9}
+.cs6__f{display:flex;align-items:center;gap:12px;width:100%;height:66px;padding:0 18px 0 8px;border:1.5px solid transparent;border-radius:999px;cursor:pointer;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(90deg,#5C8BE0 0%,#9C7BEB 52%,#E77AE0 100%) border-box;box-shadow:0 8px 24px rgba(130,74,234,.12);text-align:right;font-family:'Ploni',var(--ds-font,system-ui),sans-serif;color:#0E1626}
+.cs6__f > span:first-child{flex:1 1 auto;min-width:0}
+.cs6__f b{display:block;font:600 16px/1.2 'Ploni',var(--ds-font,system-ui),sans-serif}
+.cs6__f small{display:block;margin-top:2px;color:#5B6476;font-size:13px}
+.cs6__go{flex:none;display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:linear-gradient(90deg,#5C8BE0 0%,#9C7BEB 52%,#E77AE0 100%);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 8px 20px rgba(130,74,234,.18),0 10px 26px rgba(130,74,234,.28)}
+.cs6__go svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<script>
+(() => {
+  const sbox = document.querySelector('.sbox'); if (!sbox) return;
+  const I = {
+    bed:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-8M3 14h18v4M21 18v-5a3 3 0 0 0-3-3h-7v4"/><circle cx="7" cy="11.5" r="1.6"/></svg>',
+    plane:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 13.5 4 11l1.5-1.5 7 1 3.6-3.6a1.8 1.8 0 0 1 2.5 2.5L15 13l1 7-1.5 1.5L12 15"/></svg>',
+    pack:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M4 12h16"/></svg>',
+    car:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16V12l2-5h10l2 5v4M5 16h14M5 16v2M19 16v2"/><circle cx="8" cy="13.5" r=".8"/><circle cx="16" cy="13.5" r=".8"/></svg>',
+    arrow:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>' };
+  const T = [['bed','מלונות'],['plane','טיסות'],['pack','חבילות נופש'],['car','רכב']];
+  const w = document.createElement('div'); w.className = 'cs6';
+  w.innerHTML = `<div class="cs6__tabs" role="tablist" aria-label="מה מחפשים">${T.map((t, i) => `<button type="button" class="cs6__tab" role="tab" aria-selected="${!i}">${I[t[0]]}${t[1]}</button>`).join('')}</div><button type="button" class="cs6__f"><span><b>חיפוש מלונות</b><small>יעד, מלון או אזור</small></span><span class="cs6__go">${I.arrow}</span></button>`;
+  sbox.parentNode.insertBefore(w, sbox);
+  w.querySelector('.cs6__tabs').addEventListener('click', e => { const b = e.target.closest('.cs6__tab'); if (!b) return; w.querySelectorAll('.cs6__tab').forEach(x => x.setAttribute('aria-selected', x === b)); });
+  w.querySelector('.cs6__f').addEventListener('click', () => { const f = document.getElementById('field'); if (f) f.click(); });
+})();
+</script>
 </body>
 </html>
