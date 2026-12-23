@@ -1,0 +1,146 @@
+/* ---------- concept 4, round 2 (designer, 2026-12-23) ---------- */
+/* the opening shows more of its photo */
+[data-c="v33"] .v5{padding-top:132px}
+[data-c="v33"] .v5__s{margin-top:150px}
+/* Booking: Mor's hanging tags over the sea, in colour; the FlyAll tag in the brand gradient */
+.v4b{margin:0 16px}
+.v4b h3{margin:0;font:700 26px/1.18 'Ploni',system-ui,sans-serif;color:var(--ink);text-wrap:balance}
+.v4b > p{margin:6px 0 0;font-size:16px;color:var(--mute)}
+.v4b > p a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#824AEA;text-decoration-thickness:2px}
+.v4b__ph{position:relative;height:360px;margin-top:46px;border-radius:30px;box-shadow:0 16px 36px rgba(53,40,140,.18)}
+.v4b__ph > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 50%;border-radius:30px}
+.v4b__ph::after{content:"";position:absolute;inset:0;border-radius:30px;background:radial-gradient(80% 55% at 85% 0%,rgba(246,61,228,.38),transparent 70%),radial-gradient(70% 50% at 0% 10%,rgba(27,94,206,.4),transparent 70%),linear-gradient(180deg,rgba(130,74,234,.12),rgba(13,18,51,0) 45%,rgba(13,18,51,.25))}
+.v4b .bt__tag{top:-44px;width:128px;filter:drop-shadow(0 14px 20px rgba(13,18,51,.28))}
+.v4b .bt__tag::before{height:44px;background:rgba(13,18,51,.3)}
+.v4b .bt__in{margin-top:42px}
+.v4b .bt__tag--bk{left:22px;transform:rotate(8deg)}
+.v4b .bt__tag--bk .bt__in{background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#6B7088}
+.v4b .bt__tag--fa{left:132px;transform:rotate(-5deg)}
+.v4b .bt__tag--fa .bt__in{background:var(--btn);color:#fff}
+.v4b .bt__tag--fa .bt__in i{background:rgba(255,255,255,.55)}
+.v4b .bt__tag--fa b{font-size:30px}
+.v4b__l{position:absolute;z-index:2;inset:auto 10px 10px;display:grid;grid-template-columns:repeat(3,1fr);padding:12px 4px;border-radius:22px;background:rgba(255,255,255,.78);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.8)}
+.v4b__l span{display:flex;flex-direction:column;align-items:center;gap:3px;padding:0 4px;text-align:center;font:400 12.5px/1.2 'Ploni',system-ui,sans-serif;color:var(--mute)}
+.v4b__l span + span{border-right:1px solid rgba(13,18,51,.12)}
+.v4b__l b{font:700 15px/1.15 'Ploni',system-ui,sans-serif;color:var(--ink)}
+.v4b__l svg{width:22px;height:22px;margin-bottom:2px;fill:none;stroke:url(#v4grad);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* hot deals: a cover-flow, the middle card large and the neighbours turned away behind it */
+.v4d{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 17% 16px;scrollbar-width:none;perspective:1000px}
+.v4d::-webkit-scrollbar{display:none}
+.v4d__i{position:relative;flex:0 0 100%;height:410px;margin:0 -9%;scroll-snap-align:center;border-radius:28px;overflow:hidden;background:#0D1233;box-shadow:0 18px 40px rgba(13,18,51,.28);will-change:transform}
+.v4d__i > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.v4d__i::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,10,24,.35) 0%,rgba(8,10,24,0) 30%,rgba(8,10,24,.1) 50%,rgba(8,10,24,.85) 100%);pointer-events:none}
+.v4d__sh{position:absolute;inset:0;z-index:2;background:#0D1233;opacity:var(--dim,0);pointer-events:none}
+.v4d__top{position:absolute;z-index:1;top:14px;right:14px;left:14px;display:flex;justify-content:space-between;align-items:center}
+.v4d__top .tag{position:static}
+.v4d__n{padding:5px 9px;border-radius:999px;background:rgba(8,10,24,.4);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;font:600 12px/1 'Ploni',system-ui,sans-serif}
+.v4d__b{position:absolute;z-index:1;inset:auto 16px 16px;color:#fff}
+.v4d__b b{display:block;font:700 25px/1.12 'Ploni',system-ui,sans-serif;text-wrap:balance}
+.v4d__b small{display:block;margin-top:6px;font-size:14.5px;line-height:1.3;opacity:.9}
+.v4d__b .chip{margin-top:10px}
+.v4d__b .v4go{margin-top:14px}
+.v4go{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;height:46px;border:0;border-radius:999px;background:#fff;color:var(--ink);font:600 15px/1 'Ploni',system-ui,sans-serif;box-shadow:0 8px 20px rgba(8,10,24,.2)}
+.v4go svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
+.v4dots{display:flex;justify-content:center;gap:6px;direction:rtl}
+.v4d__n{direction:ltr;unicode-bidi:isolate}
+.v4dots i{width:6px;height:6px;border-radius:999px;background:rgba(13,18,51,.18);transition:width .25s,background .25s}
+.v4dots i.on{width:22px;background:var(--btn)}
+/* Sol: her picks as stories, one big frame that moves on by itself, her circles underneath */
+.v4s{margin:0 16px}
+.v4s__st{position:relative;height:470px;border-radius:30px;overflow:hidden;background:#0D1233;box-shadow:0 18px 40px rgba(13,18,51,.25)}
+.v4s__f{position:absolute;inset:0;opacity:0;transition:opacity .5s}
+.v4s__f.on{opacity:1}
+.v4s__f img{width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
+.v4s__f.on img{animation:v4kb 5s linear forwards}
+@keyframes v4kb{to{transform:scale(1.14)}}
+.v4s__st::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,10,24,.55) 0%,rgba(8,10,24,0) 26%,rgba(8,10,24,0) 52%,rgba(8,10,24,.85) 100%);pointer-events:none}
+.v4s__bar{position:absolute;z-index:3;top:12px;right:14px;left:14px;display:flex;gap:4px}
+.v4s__bar i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.35);overflow:hidden}
+.v4s__bar i::before{content:"";display:block;height:100%;width:0;background:#fff}
+.v4s__bar i.done::before{width:100%}
+.v4s__bar i.on::before{animation:v4fill 5s linear forwards}
+@keyframes v4fill{to{width:100%}}
+.v4s__who{position:absolute;z-index:3;top:26px;right:14px;display:flex;align-items:center;gap:8px;color:#fff}
+.v4s__who img{width:36px;height:36px;border-radius:50%;object-fit:cover;padding:2px;background:var(--btn)}
+.v4s__who b{display:block;font:700 14px/1 'Ploni',system-ui,sans-serif}
+.v4s__who small{display:block;margin-top:3px;font-size:12.5px;opacity:.85}
+.v4s__q{position:absolute;z-index:3;top:86px;right:14px;max-width:230px;margin:0;padding:10px 14px;border-radius:18px 4px 18px 18px;background:rgba(255,255,255,.92);color:var(--ink);font:500 15px/1.3 'Ploni',system-ui,sans-serif;box-shadow:0 8px 20px rgba(8,10,24,.2);transition:opacity .3s}
+.v4s__ft{position:absolute;z-index:3;inset:auto 16px 16px;color:#fff}
+.v4s__ft b{display:block;font:700 30px/1.05 'Ploni',system-ui,sans-serif}
+.v4s__ft small{display:block;margin-top:6px;font-size:14.5px;opacity:.9}
+.v4s__ft .v4go{margin-top:14px}
+.v4s__tap{position:absolute;z-index:2;top:0;bottom:120px;width:50%;border:0;background:transparent}
+.v4s__tap--n{left:0}
+.v4s__tap--p{right:0}
+.v4s__th{display:flex;justify-content:space-between;gap:6px;margin-top:14px}
+.v4s__th button{display:flex;flex-direction:column;align-items:center;gap:5px;padding:0;border:0;background:none;font:600 12.5px/1 'Ploni',system-ui,sans-serif;color:var(--mute)}
+.v4s__th span{display:block;width:58px;height:58px;padding:2.5px;border-radius:50%;background:rgba(13,18,51,.12)}
+.v4s__th img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.v4s__th button.on span{background:var(--btn)}
+.v4s__th button.on{color:var(--ink)}
+/* the add-ons as a boarding pass: tap + to add one, the total adds up at the bottom */
+.v4p{margin:0 16px;border-radius:26px;background:#fff;box-shadow:0 14px 34px rgba(53,40,140,.14);overflow:hidden}
+.v4p__h{position:relative;padding:18px 18px 22px;background:radial-gradient(70% 90% at 90% 0%,rgba(246,61,228,.55),transparent 70%),radial-gradient(70% 90% at 0% 100%,rgba(27,94,206,.7),transparent 70%),#2A1D6B;color:#fff}
+.v4p__h small{display:block;font:600 12px/1 'Ploni',system-ui,sans-serif;letter-spacing:.08em;opacity:.75}
+.v4p__r{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;direction:ltr}
+.v4p__r b{font:800 30px/1 'Ploni',system-ui,sans-serif;letter-spacing:.02em}
+.v4p__r em{flex:1;position:relative;height:1px;border-top:1.5px dashed rgba(255,255,255,.5);font-style:normal}
+.v4p__r em svg{position:absolute;left:50%;top:-12px;width:22px;height:22px;margin-left:-11px;fill:#fff;transform:rotate(90deg)}
+.v4p__c{display:flex;justify-content:space-between;margin-top:6px;font:400 12.5px/1 'Ploni',system-ui,sans-serif;opacity:.8;direction:ltr}
+.v4p__cut{position:relative;height:0;border-top:2px dashed rgba(13,18,51,.14);margin:0 16px}
+.v4p__cut::before,.v4p__cut::after{content:"";position:absolute;top:-12px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 0 transparent}
+.v4p__cut::before{right:-28px;background:var(--page,#F4F2FA)}
+.v4p__cut::after{left:-28px;background:var(--page,#F4F2FA)}
+.v4p ul{margin:0;padding:6px 14px 4px;list-style:none}
+.v4p li{display:flex;align-items:center;gap:12px;padding:10px 0}
+.v4p li + li{border-top:1px solid rgba(13,18,51,.07)}
+.v4p li img{flex:none;width:48px;height:48px;border-radius:14px;object-fit:cover}
+.v4p li span{flex:1;min-width:0;font:600 15px/1.2 'Ploni',system-ui,sans-serif;color:var(--ink)}
+.v4p li small{display:block;margin-top:3px;font:400 13px/1 'Ploni',system-ui,sans-serif;color:var(--mute)}
+.v4p li button{flex:none;display:grid;place-items:center;width:36px;height:36px;border:1.5px solid transparent;border-radius:50%;background:linear-gradient(#fff,#fff) padding-box,var(--btn) border-box;transition:transform .2s}
+.v4p li button svg{width:16px;height:16px;fill:none;stroke:#824AEA;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.v4p li button .ok{display:none}
+.v4p li.on button{background:var(--btn);transform:scale(1.06)}
+.v4p li.on button svg{stroke:#fff}
+.v4p li.on button .pl{display:none}
+.v4p li.on button .ok{display:block}
+.v4p__sum{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 14px 14px;padding:12px 14px;border-radius:18px;background:#F4F2FA;font:400 13.5px/1.25 'Ploni',system-ui,sans-serif;color:var(--mute)}
+.v4p__sum b{display:block;font:700 17px/1.2 'Ploni',system-ui,sans-serif;color:var(--ink)}
+.v4p__sum .cta{height:42px;padding:0 18px;font-size:15px}
+/* the goods as a bento: the trolley large, the small things around it */
+.v4g{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:112px;gap:8px;margin:0 16px}
+.v4g__t{position:relative;border-radius:20px;overflow:hidden;background:#EEEAF6}
+.v4g__t:first-child{grid-column:span 2;grid-row:span 2;border-radius:26px}
+.v4g__t img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.v4g__t::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,10,24,0) 50%,rgba(8,10,24,.6));pointer-events:none}
+.v4g__t p{position:absolute;z-index:1;inset:auto 8px 8px;margin:0;color:#fff;font:600 12.5px/1.15 'Ploni',system-ui,sans-serif}
+.v4g__t p small{display:block;margin-top:2px;font-weight:400;opacity:.9}
+.v4g__t:first-child p{inset:auto 14px 14px;font-size:18px}
+.v4g__t:first-child p small{font-size:14px}
+.v4g__t i{position:absolute;z-index:1;top:8px;left:8px;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.9);box-shadow:0 4px 10px rgba(13,18,51,.18)}
+.v4g__t:first-child i{top:12px;left:12px;width:38px;height:38px}
+.v4g__t i svg{width:15px;height:15px;fill:none;stroke:#824AEA;stroke-width:2.4;stroke-linecap:round}
+.v4g + .ctaRow{margin-top:18px}
+.v4g__or{display:none}
+.v4g__t:first-child .v4g__or{display:inline}
+.v4g__t p{font-size:13.5px}
+.v4g__t p small{font-weight:700;font-size:13px}
+
+/* Allstars as three tilted category cards (designer's screenshot) */
+.v4a{margin:0 16px;padding:26px 0 6px}
+.v4a .as__mark{display:flex;justify-content:center;align-items:baseline;gap:6px;text-align:center}
+.v4a .asb__h{text-align:center}
+.v4a__q{margin:22px 4px 14px;font:700 17px/1 'Ploni',system-ui,sans-serif;color:var(--ink)}
+.v4a__l{display:grid;gap:18px}
+.v4a__c{position:relative;height:200px;border-radius:26px;overflow:hidden;background:#0D1233;box-shadow:0 14px 30px rgba(13,18,51,.22)}
+.v4a__c:nth-child(1){transform:rotate(-2deg)}
+.v4a__c:nth-child(2){transform:rotate(1.5deg)}
+.v4a__c:nth-child(3){transform:rotate(-1.5deg)}
+.v4a__c img,.v4a__c video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.v4a__c::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,10,24,.35),rgba(8,10,24,.05) 45%,rgba(8,10,24,.55))}
+.v4a__c h4{position:absolute;z-index:1;top:16px;right:18px;margin:0;color:#fff;font:800 32px/1 'Ploni',system-ui,sans-serif;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.v4a__n{position:absolute;z-index:1;top:20px;left:16px;padding:7px 11px;border-radius:999px;background:rgba(8,10,24,.55);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;font:700 13px/1 'Ploni',system-ui,sans-serif}
+.v4a__p{position:absolute;z-index:1;right:18px;bottom:22px;margin:0;color:#fff;font:400 15px/1 'Ploni',system-ui,sans-serif;text-shadow:0 1px 8px rgba(0,0,0,.4)}
+.v4a__p b{font-weight:700;font-size:18px}
+.v4a__go{position:absolute;z-index:1;left:14px;bottom:14px;display:grid;place-items:center;width:48px;height:48px;border:0;border-radius:50%;background:rgba(255,255,255,.28);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
+.v4a__go svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
