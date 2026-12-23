@@ -82,38 +82,31 @@
 .v4s__th button.on span{background:var(--btn)}
 .v4s__th button.on{color:var(--ink)}
 /* the add-ons as a boarding pass: tap + to add one, the total adds up at the bottom */
-.v4p{margin:0 16px;border-radius:26px;background:#fff;box-shadow:0 14px 34px rgba(53,40,140,.14);overflow:hidden}
-.v4p__h{display:flex;align-items:center;gap:12px;padding:16px 16px 12px;border-bottom:1px solid rgba(13,18,51,.07)}
-.v4p__h i{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:var(--btn)}
-.v4p__h i svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.v4p__h b{display:block;font:700 17px/1.2 'Ploni',system-ui,sans-serif;color:var(--ink)}
-.v4p__h small{display:block;margin-top:3px;font:400 13px/1.25 'Ploni',system-ui,sans-serif;color:var(--mute)}
-.v4p ul{margin:0;padding:4px 14px 8px;list-style:none}
-.v4p li{display:flex;align-items:center;gap:12px;padding:10px 0}
-.v4p li + li{border-top:1px solid rgba(13,18,51,.07)}
-.v4p li img{flex:none;width:48px;height:48px;border-radius:14px;object-fit:cover}
-.v4p li span{flex:1;min-width:0;font:600 15px/1.2 'Ploni',system-ui,sans-serif;color:var(--ink)}
-.v4p li small{display:block;margin-top:3px;font:400 13px/1 'Ploni',system-ui,sans-serif;color:var(--mute)}
-.v4p li button{flex:none;display:grid;place-items:center;width:36px;height:36px;border:1.5px solid transparent;border-radius:50%;background:linear-gradient(#fff,#fff) padding-box,var(--btn) border-box;transition:transform .2s}
-.v4p li button svg{width:16px;height:16px;fill:none;stroke:#824AEA;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.v4p li button .ok{display:none}
-.v4p li.on button{background:var(--btn);transform:scale(1.06)}
-.v4p li.on button svg{stroke:#fff}
-.v4p li.on button .pl{display:none}
-.v4p li.on button .ok{display:block}
-/* the goods as a bento: the trolley large, the small things around it */
+/* the add-ons: the same grid as "נשלח עד הבית", one big tile and five small; tap to add (designer, 2026-12-23) */
+.v4g--p + .v4g--p{margin-top:8px}
+.v4g--p .v4g__t{padding:0;border:0;cursor:pointer;text-align:right}
+.v4g--p .ok{display:none}
+.v4g--p .v4g__t.on i{background:var(--btn);box-shadow:none}
+.v4g--p .v4g__t.on .pl{display:none}
+.v4g--p .v4g__t.on .ok{display:block}
+.v4g--p .v4g__t.on{box-shadow:0 0 0 2px #fff,0 0 0 4px #9A4FE0,0 10px 24px rgba(13,18,51,.12)}
+.v4g__t i svg.ok{stroke:#fff}
+/* headings from "עוד בנקודות שלך" down: a light line and a bold one, as in Mor's partners section */
+.v4h .sec-h b{font-size:26px;line-height:1.18;letter-spacing:-.01em}
+.v4h .sec-h b .lt{font-weight:300}
+.v4h .sec-h small{font-size:15px;margin-top:5px}
 .v4g{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:112px;gap:8px;margin:0 16px}
-.v4g__t{position:relative;border-radius:20px;overflow:hidden;background:#EEEAF6}
-.v4g__t:first-child{grid-column:span 2;grid-row:span 2;border-radius:26px}
+.v4g__t{position:relative;border-radius:20px;overflow:hidden;background:#EEEAF6;box-shadow:0 10px 24px rgba(13,18,51,.12)}
+.v4g__t:first-child{grid-column:span 2;grid-row:span 2;border-radius:24px}
 .v4g__t img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.v4g__t::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,10,24,0) 50%,rgba(8,10,24,.6));pointer-events:none}
+.v4g__t::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,10,24,0) 38%,rgba(8,10,24,.78));pointer-events:none}
 .v4g__t p{position:absolute;z-index:1;inset:auto 8px 8px;margin:0;color:#fff;font:600 12.5px/1.15 'Ploni',system-ui,sans-serif}
 .v4g__t p small{display:block;margin-top:2px;font-weight:400;opacity:.9}
 .v4g__t:first-child p{inset:auto 14px 14px;font-size:18px}
 .v4g__t:first-child p small{font-size:14px}
-.v4g__t i{position:absolute;z-index:1;top:8px;left:8px;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.9);box-shadow:0 4px 10px rgba(13,18,51,.18)}
+.v4g__t i{position:absolute;z-index:1;top:8px;left:8px;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.22);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.45)}
 .v4g__t:first-child i{top:12px;left:12px;width:38px;height:38px}
-.v4g__t i svg{width:15px;height:15px;fill:none;stroke:#824AEA;stroke-width:2.4;stroke-linecap:round}
+.v4g__t i svg{width:15px;height:15px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round}
 .v4g + .ctaRow{margin-top:18px}
 .v4g__or{display:none}
 .v4g__t:first-child .v4g__or{display:inline}
